@@ -122,100 +122,98 @@ enum Key
     del = 0x7F, // Note del2 has a different value
 }
 
-static immutable dstring[Key] keyNames;
-shared static this()
-{
-    keyNames[Key.enter] = "Enter";
-    keyNames[Key.backspace] = "Backspace";
-    keyNames[Key.tab] = "Tab";
-    keyNames[Key.backtab] = "Backtab";
-    keyNames[Key.esc] = "Esc";
-    keyNames[Key.del2] = "Delete2";
-    keyNames[Key.del] = "Delete";
-    keyNames[Key.insert] = "Insert";
-    keyNames[Key.up] = "Up";
-    keyNames[Key.down] = "Down";
-    keyNames[Key.left] = "Left";
-    keyNames[Key.right] = "Right";
-    keyNames[Key.home] = "Home";
-    keyNames[Key.end] = "End";
-    keyNames[Key.upLeft] = "UpLeft";
-    keyNames[Key.upRight] = "UpRight";
-    keyNames[Key.downLeft] = "DownLeft";
-    keyNames[Key.downRight] = "DownRight";
-    keyNames[Key.center] = "Center";
-    keyNames[Key.pgDn] = "PgDn";
-    keyNames[Key.pgUp] = "PgUp";
-    keyNames[Key.clear] = "Clear";
-    keyNames[Key.exit] = "Exit";
-    keyNames[Key.cancel] = "Cancel";
-    keyNames[Key.pause] = "Pause";
-    keyNames[Key.print] = "Print";
-    keyNames[Key.f1] = "F1";
-    keyNames[Key.f2] = "F2";
-    keyNames[Key.f3] = "F3";
-    keyNames[Key.f4] = "F4";
-    keyNames[Key.f5] = "F5";
-    keyNames[Key.f6] = "F6";
-    keyNames[Key.f7] = "F7";
-    keyNames[Key.f8] = "F8";
-    keyNames[Key.f9] = "F9";
-    keyNames[Key.f10] = "F10";
-    keyNames[Key.f11] = "F11";
-    keyNames[Key.f12] = "F12";
-    keyNames[Key.f13] = "F13";
-    keyNames[Key.f14] = "F14";
-    keyNames[Key.f15] = "F15";
-    keyNames[Key.f16] = "F16";
-    keyNames[Key.f17] = "F17";
-    keyNames[Key.f18] = "F18";
-    keyNames[Key.f19] = "F19";
-    keyNames[Key.f20] = "F20";
-    keyNames[Key.f21] = "F21";
-    keyNames[Key.f22] = "F22";
-    keyNames[Key.f23] = "F23";
-    keyNames[Key.f24] = "F24";
-    keyNames[Key.f25] = "F25";
-    keyNames[Key.f26] = "F26";
-    keyNames[Key.f27] = "F27";
-    keyNames[Key.f28] = "F28";
-    keyNames[Key.f29] = "F29";
-    keyNames[Key.f30] = "F30";
-    keyNames[Key.f31] = "F31";
-    keyNames[Key.f32] = "F32";
-    keyNames[Key.f33] = "F33";
-    keyNames[Key.f34] = "F34";
-    keyNames[Key.f35] = "F35";
-    keyNames[Key.f36] = "F36";
-    keyNames[Key.f37] = "F37";
-    keyNames[Key.f38] = "F38";
-    keyNames[Key.f39] = "F39";
-    keyNames[Key.f40] = "F40";
-    keyNames[Key.f41] = "F41";
-    keyNames[Key.f42] = "F42";
-    keyNames[Key.f43] = "F43";
-    keyNames[Key.f44] = "F44";
-    keyNames[Key.f45] = "F45";
-    keyNames[Key.f46] = "F46";
-    keyNames[Key.f47] = "F47";
-    keyNames[Key.f48] = "F48";
-    keyNames[Key.f49] = "F49";
-    keyNames[Key.f50] = "F50";
-    keyNames[Key.f51] = "F51";
-    keyNames[Key.f52] = "F52";
-    keyNames[Key.f53] = "F53";
-    keyNames[Key.f54] = "F54";
-    keyNames[Key.f55] = "F55";
-    keyNames[Key.f56] = "F56";
-    keyNames[Key.f57] = "F57";
-    keyNames[Key.f58] = "F58";
-    keyNames[Key.f59] = "F59";
-    keyNames[Key.f60] = "F60";
-    keyNames[Key.f61] = "F61";
-    keyNames[Key.f62] = "F62";
-    keyNames[Key.f63] = "F63";
-    keyNames[Key.f64] = "F64";
-}
+static immutable dstring[Key] keyNames = [
+        Key.enter: "Enter",
+        Key.backspace: "Backspace",
+        Key.tab: "Tab",
+        Key.backtab: "Backtab",
+        Key.esc: "Esc",
+        Key.del2: "Delete2",
+        Key.del: "Delete",
+        Key.insert: "Insert",
+        Key.up: "Up",
+        Key.down: "Down",
+        Key.left: "Left",
+        Key.right: "Right",
+        Key.home: "Home",
+        Key.end: "End",
+        Key.upLeft: "UpLeft",
+        Key.upRight: "UpRight",
+        Key.downLeft: "DownLeft",
+        Key.downRight: "DownRight",
+        Key.center: "Center",
+        Key.pgDn: "PgDn",
+        Key.pgUp: "PgUp",
+        Key.clear: "Clear",
+        Key.exit: "Exit",
+        Key.cancel: "Cancel",
+        Key.pause: "Pause",
+        Key.print: "Print",
+        Key.f1: "F1",
+        Key.f2: "F2",
+        Key.f3: "F3",
+        Key.f4: "F4",
+        Key.f5: "F5",
+        Key.f6: "F6",
+        Key.f7: "F7",
+        Key.f8: "F8",
+        Key.f9: "F9",
+        Key.f10: "F10",
+        Key.f11: "F11",
+        Key.f12: "F12",
+        Key.f13: "F13",
+        Key.f14: "F14",
+        Key.f15: "F15",
+        Key.f16: "F16",
+        Key.f17: "F17",
+        Key.f18: "F18",
+        Key.f19: "F19",
+        Key.f20: "F20",
+        Key.f21: "F21",
+        Key.f22: "F22",
+        Key.f23: "F23",
+        Key.f24: "F24",
+        Key.f25: "F25",
+        Key.f26: "F26",
+        Key.f27: "F27",
+        Key.f28: "F28",
+        Key.f29: "F29",
+        Key.f30: "F30",
+        Key.f31: "F31",
+        Key.f32: "F32",
+        Key.f33: "F33",
+        Key.f34: "F34",
+        Key.f35: "F35",
+        Key.f36: "F36",
+        Key.f37: "F37",
+        Key.f38: "F38",
+        Key.f39: "F39",
+        Key.f40: "F40",
+        Key.f41: "F41",
+        Key.f42: "F42",
+        Key.f43: "F43",
+        Key.f44: "F44",
+        Key.f45: "F45",
+        Key.f46: "F46",
+        Key.f47: "F47",
+        Key.f48: "F48",
+        Key.f49: "F49",
+        Key.f50: "F50",
+        Key.f51: "F51",
+        Key.f52: "F52",
+        Key.f53: "F53",
+        Key.f54: "F54",
+        Key.f55: "F55",
+        Key.f56: "F56",
+        Key.f57: "F57",
+        Key.f58: "F58",
+        Key.f59: "F59",
+        Key.f60: "F60",
+        Key.f61: "F61",
+        Key.f62: "F62",
+        Key.f63: "F63",
+        Key.f64: "F64",
+    ];
 
 /**
  * Modifiers are special keys that when combined with other keys

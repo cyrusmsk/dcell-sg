@@ -1,6 +1,5 @@
 # Dcell
 
-[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/badges/StandWithUkraine.svg)](https://stand-with-ukraine.pp.ua)
 [![BUILD](https://img.shields.io/github/actions/workflow/status/gdamore/dcell/build.yml?branch=main&logoColor=grey&logo=github-actions&label=)](https://github.com/gdamore/dcell/actions/workflows/build.yml)
 
 _Dcell_ is a rewrite, or a language port, of my well known

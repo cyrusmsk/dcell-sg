@@ -51,43 +51,41 @@ class Glyph
         vertLine = '│',
     }
 
-    static immutable string[dchar] fallbacks;
+    static immutable string[dchar] fallbacks = [
+        sterling: "f",
+        downArrow: "v",
+        leftArrow: "<",
+        rightArrow: ">",
+        upArrow: "^",
+        bullet: "o",
+        board: "#",
+        checkerBoard: ":",
+        degree: "\\",
+        diamond: "+",
+        greaterThanEqual: ">",
+        pi: "*",
+        horizLine: "-",
+        lantern: "#",
+        plus: "+",
+        lessThanEqual: "<",
+        lowerLeftCorner: "+",
+        lowerRightCorner: "+",
+        notEqual: "!",
+        plusMinus: "#",
+        s1: "~",
+        s3: "-",
+        s7: "-",
+        s9: "_",
+        block: "#",
+        topTee: "+",
+        rightTee: "+",
+        leftTee: "+",
+        bottomTee: "+",
+        upperLeftCorner: "+",
+        upperRightCorner: "+",
+        vertLine: "|",
+    ];
 
-    shared static this()
-    {
-        fallbacks[sterling] = "f";
-        fallbacks[downArrow] = "v";
-        fallbacks[leftArrow] = "<";
-        fallbacks[rightArrow] = ">";
-        fallbacks[upArrow] = "^";
-        fallbacks[bullet] = "o";
-        fallbacks[board] = "#";
-        fallbacks[checkerBoard] = ":";
-        fallbacks[degree] = "\\";
-        fallbacks[diamond] = "+";
-        fallbacks[greaterThanEqual] = ">";
-        fallbacks[pi] = "*";
-        fallbacks[horizLine] = "-";
-        fallbacks[lantern] = "#";
-        fallbacks[plus] = "+";
-        fallbacks[lessThanEqual] = "<";
-        fallbacks[lowerLeftCorner] = "+";
-        fallbacks[lowerRightCorner] = "+";
-        fallbacks[notEqual] = "!";
-        fallbacks[plusMinus] = "#";
-        fallbacks[s1] = "~";
-        fallbacks[s3] = "-";
-        fallbacks[s7] = "-";
-        fallbacks[s9] = "_";
-        fallbacks[block] = "#";
-        fallbacks[topTee] = "+";
-        fallbacks[rightTee] = "+";
-        fallbacks[leftTee] = "+";
-        fallbacks[bottomTee] = "+";
-        fallbacks[upperLeftCorner] = "+";
-        fallbacks[upperRightCorner] = "+";
-        fallbacks[vertLine] = "|";
-    }
 }
 
 /// Box drawing characters
